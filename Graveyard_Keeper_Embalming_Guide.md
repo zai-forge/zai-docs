@@ -131,6 +131,35 @@ Não remova Skin, Flesh, Skull ou Bone esperando reduzir R: nenhuma dessas remo�
 
 O guia cobre os corpos iniciais de 5W e 6W apresentados no material original; 12 e 13W não são o limite absoluto do jogo.
 
+```mermaid
+graph TD
+    A["Receber cadáver<br/>Verificar Red Skulls"]
+
+    A --> B["1 Red<br/>Dark Injection<br/>ou Remove Skull"]
+    A --> C["2–4 Red<br/>Nenhum preparo necessário"]
+    A --> D["5+ Red<br/>Trocar órgãos até ajustar R"]
+
+    B --> E
+    C --> E
+    D --> E
+
+    E["Embalming Table<br/>──────────────<br/>1. Lye Injection<br/>2. Glue Injection<br/>3. Silver Injection<br/>4. Gold Injection"]
+
+    E --> F["Autopsy Table<br/>──────────────<br/>5. Remove Blood<br/>6. Remove Fat"]
+
+    F --> G["0 Red / 12 ou 13 White"]
+
+    classDef neutral fill:#334155,stroke:#64748b,color:#ffffff;
+    classDef warning fill:#422d10,stroke:#d97706,color:#fbbf24;
+    classDef success fill:#143322,stroke:#16a34a,color:#86efac;
+    classDef danger fill:#451a1a,stroke:#dc2626,color:#fca5a5;
+
+    class A,E,F neutral;
+    class B warning;
+    class C,G success;
+    class D danger;
+```
+
 ## Referências
 
 - [Graveyard Keeper Wiki — Embalming Table](https://graveyardkeeper.fandom.com/wiki/Embalming_table)
